@@ -1,0 +1,65 @@
+/* 
+  Author: Cristian Segura
+  File: print.css
+  Date: 09/29/2025
+  Description: Print stylesheet for the project
+*/
+
+/* Example starter rule for print */
+nav, footer {
+  display: none; /* Hide nav and footer in print */
+}
+
+/* Hide navigation and footer in print */
+nav, footer {
+  display: none !important;
+}
+
+/* Hide all images in print */
+img {
+  display: none !important;
+}
+
+/* Force simple vertical flow for print (override grid/flex layouts) */
+body, main {
+  display: block !important;
+  width: auto !important;
+}
+
+/* Ensure the image-flex section prints as a normal block */
+#image-flex {
+  display: block !important;
+}
+
+/* Make each section stack vertically and avoid breaking them internally when possible */
+section {
+  display: block !important;
+  clear: both;
+  margin: 0 0 1rem 0;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+/* Mobile adjustments: header, h1 and footer */
+@media (max-width: 599px) {
+  header {
+    padding: 0.75rem 1rem;
+    background-color: #f7f7f7;
+    text-align: center;
+  }
+
+  header h1 {
+    font-size: 1.25rem;
+    margin: 0;
+    line-height: 1.2;
+    font-weight: 600;
+  }
+
+  footer {
+    padding: 0.75rem 1rem;
+    background-color: #f7f7f7;
+    text-align: center;
+    font-size: 0.95rem;
+    color: #333;
+  }
+}
